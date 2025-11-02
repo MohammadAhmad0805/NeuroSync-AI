@@ -148,7 +148,7 @@ export default function Navbar() {
               <h1 className="text-[1.4vw] max-sm:text-[4.3vw] max-sm:font-[400] font-light z-10">VPS</h1>
               <p className="text-[1vw] max-sm:text-center max-sm:text-[2.9vw] max-sm:w-full opacity-70 leading-[1.4] w-[28.5vw] z-10">
                 A virtual private server (VPS) is a machine that contains all the software and all the data
-                necessary to run the application's website. It is called virtual because it consumes only
+                necessary to run the {`application's`} website. It is called virtual because it consumes only
                 part of the physical resources of the server managed by a third-party provider.
               </p>
             </div>
@@ -171,7 +171,7 @@ export default function Navbar() {
               overflow-hidden text-white">
               <img className="w-[3vw] max-sm:w-[10vw]" src="/Images/box3.png" alt="" />
               <h1 className="text-[1.4vw] max-sm:text-[4.3vw] max-sm:font-[400]" >Decentralized</h1>
-              <p className="text-[1vw] max-sm:text-center max-sm:text-[2.9vw] max-sm:w-full opacity-70 leading-[1.4] w-[28.5vw]" >A virtual private server (VPS) is a machine that contains all the software and all the data necessary to run the application's website. It is called virtual because it consumes only part of the physical resources of the server managed by a third-party provider.</p>
+              <p className="text-[1vw] max-sm:text-center max-sm:text-[2.9vw] max-sm:w-full opacity-70 leading-[1.4] w-[28.5vw]" >A virtual private server (VPS) is a machine that contains all the software and all the data necessary to run the {`application's`} website. It is called virtual because it consumes only part of the physical resources of the server managed by a third-party provider.</p>
             </div>
             <div className="relative flex flex-col w-[35vw] max-sm:gap-[2.5vw] max-sm:rounded-[6vw] max-sm:p-[5vw] max-sm:items-center max-sm:w-full p-[3.5vw] rounded-[2.5vw] gap-[1vw]
               bg-[#050520]
